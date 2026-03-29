@@ -1,0 +1,45 @@
+﻿body {
+   /* font-family: Arial;
+    margin: 40px;
+       */
+   padding: 1em;
+   font-family:Arial, Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    /*
+    color: #333;
+    */
+    margin-top: 0;
+    color: navy;
+}
+
+label{
+
+    display: inline-block;
+    width: 10em;
+    padding-right: 1em;
+
+}
+
+div {
+    /*
+    margin-bottom: 10px;
+    */
+    margin-bottom: .5em;
+}
+
+input {
+    padding: 5px;
+    width: 200px;
+
+}
+
+button {
+    padding: 6px 12px;
+}
+
+span {
+    color: red;
+    font-size: 12px;
+}
